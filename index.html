@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="../CRUD Lec/CSS/bootstrap.min.css">
+    <title>CRUD</title>
+</head>
+<body>
+    <div class="py-5 w-75 mx-auto ">
+        <div class="form-floating mb-3">
+            <input type="text" class="form-control border-0 border-bottom" id="ProductName" placeholder="name@example.com">
+            <label for="ProductName">Product Name:</label>
+        </div>
+        <div class="form-floating mb-3">
+            <input type="number" class="form-control border-0 border-bottom" id="productprice" placeholder="Password">
+            <label for="productprice">Product Price:</label>
+        </div>
+        <div class="form-floating mb-3">
+            <input list="Category" type="text" class="form-control border-0 border-bottom" id="ProductCategory" placeholder="name@example.com">
+            <label for="ProductCategory">Product Category:</label>
+            
+            <datalist id="Category">
+                <option value="TVs">TVs</option>
+                <option value="Laptop">Laptop</option>
+                <option value="Screens">Screens</option>
+                <option value="electronics">electronics</option>
+                <option value="Mopiles">Mopiles</option>
+            </datalist>
+        </div>    
+        <div class="form-floating mb-3">
+            <textarea class="form-control border-0 border-bottom" placeholder="Leave a Descrebtion here" id="ProductDesc" ></textarea>
+            <label for="ProductDesc">Descrebtion</label>
+        </div>
+        <div class="form-floating mb-3">
+            <input type="file" class="form-control border-0 border-bottom" id="ProductImage" placeholder="name@example.com">
+            <label for="ProductImage">Product Image:</label>
+        </div>
+
+        <button onclick="addprod();" class="btn btn-info text-light">Add Product.</button>
+    </div>
+    <div class="container">
+        <div class="row py-5" id="rowdata">
+
+            
+
+        </div>
+    </div>
+    <script src="./JS/main.js"></script>
+    <script src="./JS/bootstrap.bundle.min.js"></script>
+</body>
+</html>
